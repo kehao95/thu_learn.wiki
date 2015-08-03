@@ -1,7 +1,9 @@
 ## 网络学堂基本元素结构
 
 - 学期
-    - 课程 集
+    Semester
+    - 课程集
+        yeild Course:courses
 
 - 课程
     Course
@@ -9,11 +11,11 @@
         str:name
     - 课程id号
         int:id
-    - 课程作业 集
+    - 课程作业集
         yeild Work:works
-    - 课程通知 集
-        yeild Message:messages
-    - 课程文件 集
+    - 课程通知集
+        yeildMessage:messages
+    - 课程文件集
         yield CourseFile:files[^1]
 
 - 课程作业
