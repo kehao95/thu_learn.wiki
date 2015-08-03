@@ -14,7 +14,7 @@
     - 课程作业集
         yeild Work:works
     - 课程通知集
-        yeildMessage:messages
+        yeild Message:messages
     - 课程文件集
         yield CourseFile:files[^1]
 
@@ -43,4 +43,4 @@
         str:time yyyy-mm-dd
 
 - 课程文件
-    # TODO
+    #TODO
