@@ -1,46 +1,31 @@
 ## 网络学堂基本元素结构
 
-- 学期
-    Semester
-    - 课程集
-        yeild Course:courses
 
-- 课程
-    Course
-    - 课程名
-        str:name
-    - 课程id号
-        int:id
-    - 课程作业集
-        yeild Work:works
-    - 课程通知集
-        yeildMessage:messages
-    - 课程文件集
-        yield CourseFile:files[^1]
 
-- 课程作业
-    Work
-    - 作业id       
-        int:id
-    - 作业名称
-        str:title
-    - 作业描述
-        str:details
-    - 作业附件
-        str:file (file download link)
-    - 开始时间      
-        str:start_time yyyy-mm-dd
-    - 结束时间
-        str:end_time yyyy-mm-dd
-
-- 课程通知
-    Message
-    - 标题
-        str:title
-    - 内容
-        str:content
-    - 时间
-        str:time yyyy-mm-dd
-
-- 课程文件
-    # TODO
+|元素|标识符|类型|
+|--:|:--|:--|
+|<br>|
+|**学期**|Semester|class|
+|课程集|courses|yeild Course|
+|<br>|
+|**课程**|Course|class|
+| 课程名 |name| str|
+| 课程id号  |id| int|
+| 课程作业集 |works| yeild Work|
+| 课程通知集 |messages| yeild Message|
+| 课程文件集 |files| yield CourseFile|
+|<br>|
+| **课程作业**|Work|class|
+| 作业id|id|int|
+| 作业名称|title|str|
+| 作业描述|details|str|
+| 作业附件|file |str (file download link)|
+| 作业开始时间|start_time|str (yyyy-mm-dd)|
+| 作业结束时间|end_time|str (yyyy-mm-dd)|
+|<br>|
+| **课程通知**| Message|   class|
+| 通知标题|title|        str|
+| 通知内容|content|        str|
+| 通知时间|time|        str (yyyy-mm-dd)|
+|<br>|
+| **课程文件**| TODO||
