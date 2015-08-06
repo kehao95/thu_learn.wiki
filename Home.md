@@ -4,4 +4,6 @@
 如果喜欢请为我点一个Star  
 欢迎Fork+Pull Request  
 
-
+## 参考
+1. 代码风格参考 [PEP 0008 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
+1. 多线程处理参考文章[parallelism-in-one-line](http://chriskiehl.com/article/parallelism-in-one-line/)强烈推荐！
