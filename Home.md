@@ -4,11 +4,4 @@
 如果喜欢请为我点一个Star
 欢迎Fork+Pull Request
 
-## TODO List
-（如果你愿参与请先发一个issue以免进度冲突 加粗为目前主要工作）
-- Wiki中网络学堂元素细节扩充，请参见相应页面 
-- Unit Tests
-- **Courses类**
-- Message类
-- **代码模块化组织**
 
